@@ -11,3 +11,10 @@ src/generated/
 .claude/
 *.log
 .DS_Store
+
+# IDE and editor-generated files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
